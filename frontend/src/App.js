@@ -1,17 +1,3 @@
-// import React from "react";
-// import TagForm from "./components/TagForm";
-
-// function App() {
-//   return (
-//     <div style={{ padding: "40px", fontFamily: "Arial" }}>
-//       <h2>Smart Product Tagging System</h2>
-//       <TagForm />
-//     </div>
-//   );
-// }
-
-// export default App;
-
 import React from "react";
 import TagForm from "./components/TagForm";
 

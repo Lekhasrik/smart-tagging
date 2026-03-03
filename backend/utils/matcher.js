@@ -1,25 +1,3 @@
-// function matchTags(products, tags) {
-//   const result = [];
-
-//   products.forEach(product => {
-//     const lowerProduct = product.toLowerCase();
-//     let matched = [];
-
-//     tags.forEach(tag => {
-//       if (lowerProduct.includes(tag.toLowerCase())) {
-//         matched.push(tag);
-//       }
-//     });
-
-//     if (matched.length > 0) {
-//       result.push({ product, tags: [...new Set(matched)] });
-//     }
-//   });
-
-//   return result;
-// }
-
-// module.exports = matchTags;
 
 const natural = require("natural");
 const TfIdf = natural.TfIdf;
